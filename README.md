@@ -1,0 +1,1 @@
+# des_apli_mobile
