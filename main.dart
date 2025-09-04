@@ -1,3 +1,4 @@
+import 'dart:ffi';
 import 'dart:io';
 //git checkout -b aula-3/comando-if - comando para criar uma nova branch
 
@@ -55,17 +56,17 @@ Select, se a renda for maior que 30000
 Exclusive, se for maior que 60000 e saldo maior que 100000 */
 
 void main(){
-double renda = 65000;
+double renda = 30004;
 double saldo = 100010;
-if (renda > 1400){
-  print('Cliente Varejo');
+if (renda > 60000 && saldo > 100000){
+  print('Cliente Exclusive');
 }
-else if(renda > 5000){
+else if(renda > 50000){
   print('Cliente Vangogh');
   }
   else if(renda > 30000){
     print('CLiente Select');
   }
-  else if(renda >60000, saldo>100000)
+  else if(renda > 60000)
   print('Cliente Exclusive');
 }
