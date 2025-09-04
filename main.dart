@@ -1,6 +1,7 @@
 import 'dart:io';
+//git checkout -b aula-3/comando-if - comando para criar uma nova branch
 
-/* void main (){
+/*Cadastro  void main (){
   List<String?> alunos =[];
   bool CadastrarOutroAluno = true;
   while(CadastrarOutroAluno){
@@ -27,7 +28,7 @@ import 'dart:io';
   }
 }*/
 
-void main(){
+/* Comando IF void main(){
   int idade=18;
   if(idade < 18)
   { 
@@ -35,4 +36,36 @@ void main(){
     return;
   }
     print('Pode entrar na balada');
+} */
+
+/* Estrutura Tenário void main(){
+  bool aprovado = false;
+  String info;
+  info = aprovado ? "Aprovado":"Reprovado"; 
+  print(info);
+
+}*/
+
+/* Exercicio
+a partir de uma variavel chamada renda e saldo, imprima
+
+Varejo, se a renda for maior que 1400
+Vangogh, se a renda for maior que 5000
+Select, se a renda for maior que 30000
+Exclusive, se for maior que 60000 e saldo maior que 100000 */
+
+void main(){
+double renda = 65000;
+double saldo = 100010;
+if (renda > 1400){
+  print('Cliente Varejo');
+}
+else if(renda > 5000){
+  print('Cliente Vangogh');
+  }
+  else if(renda > 30000){
+    print('CLiente Select');
+  }
+  else if(renda >60000, saldo>100000)
+  print('Cliente Exclusive');
 }
